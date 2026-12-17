@@ -1,0 +1,5 @@
+nltk
+spacy
+transformers
+
+# Install the English model with: python -m spacy download en_core_web_sm
